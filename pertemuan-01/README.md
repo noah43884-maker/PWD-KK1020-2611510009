@@ -16,5 +16,5 @@ Pada P2 saya membangun halaman profil menggunakan struktur HTML5 yang valid, ele
 - Hasil validasi akhir: Valid tanpa error maupun warning pada W3C Markup Validation Service.
 
 ## GitHub Pages
-URL: https://noah43884-maker.github.io/PWD-KK1020-2611510009/pertemuan-02/
+URL: https://noah43884-maker.github.io/PWD-KK1020-2611510009/pertemuan-01/
 
