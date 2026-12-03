@@ -123,7 +123,7 @@ switch ($programStudi) {
 				<li><a href="#home">Beranda</a></li>
 				<li><a href="#about">Tentang</a></li>
 				<li><a href="#contact">Kontak</a></li>
-				<li><a href="#seminar">Pendaftaran Seminar</a></li>
+				<li><a href="#pendaftaran-seminar">Pendaftaran Seminar</a></li>
 			</ul>
 		</nav>
 	</header>
@@ -295,8 +295,92 @@ switch ($programStudi) {
 				</article>
 			<?php endif; ?>
 		</section>
-	</main>
+		<section id="pendaftaran-seminar">
+    <h2>Pendaftaran Seminar Teknologi</h2>
 
+    <?php if ($flash !== null): ?>
+        <div class="flash flash-<?= e($flash['type']) ?>">
+            <?= e($flash['message']) ?>
+        </div>
+    <?php endif; ?>
+
+    <form action="store.php" method="POST">
+        <div>
+            <label for="nama_peserta">Nama Peserta</label><br>
+            <input type="text" id="nama_peserta" name="nama_peserta" required>
+        </div>
+
+        <div>
+            <label for="nim">NIM</label><br>
+            <input type="text" id="nim" name="nim" required>
+        </div>
+
+        <div>
+            <label for="program_studi">Program Studi</label><br>
+            <input type="text" id="program_studi" name="program_studi" required>
+        </div>
+
+        <div>
+            <label for="pilihan_seminar">Pilihan Seminar</label><br>
+            <select id="pilihan_seminar" name="pilihan_seminar" required>
+                <option value="">-- Pilih Seminar --</option>
+                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Cyber Security">Cyber Security</option>
+                <option value="Data Analytics">Data Analytics</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="alasan_mengikuti_seminar">Alasan Mengikuti Seminar</label><br>
+            <textarea id="alasan_mengikuti_seminar" name="alasan_mengikuti_seminar" rows="4" required></textarea>
+        </div>
+
+        <br>
+        <button type="submit">Kirim</button>
+        <button type="reset">Batal</button>
+    </form>
+
+    <h3>Daftar Pendaftar Seminar</h3>
+    <?php if (count($pendaftar) === 0): ?>
+        <p>Belum ada data pendaftaran seminar.</p>
+    <?php else: ?>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Peserta</th>
+                    <th>NIM</th>
+                    <th>Program Studi</th>
+                    <th>Pilihan Seminar</th>
+                    <th>Alasan Mengikuti Seminar</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <?php foreach ($pendaftar as $i => $row): ?>
+                    <tr>
+                        <td><?= $i + 1 ?></td>
+                        <td><?= e($row['nama_peserta']) ?></td>
+                        <td><?= e($row['nim']) ?></td>
+                        <td><?= e($row['program_studi']) ?></td>
+                        <td><?= e($row['pilihan_seminar']) ?></td>
+                        <td><?= e($row['alasan_mengikuti_seminar']) ?></td>
+                        <td>
+                            <a href="edit.php?id=<?= (int) $row['id'] ?>">Edit</a>
+                            <form action="delete.php" method="POST" style="display:inline;" onsubmit="return confirm('Yakin ingin menghapus data ini?');">
+                                <input type="hidden" name="id" value="<?= (int) $row['id'] ?>">
+                                <button type="submit">Hapus</button>
+                            </form>
+                        </td>
+                    </tr>
+                <?php endforeach; ?>
+            </tbody>
+        </table>
+    <?php endif; ?>
+</section>		
+
+	</main>
 	<footer>
 		<p>&copy; <?= date("Y") ?> <?php echo $namaMahasiswa; ?> [<?= $nim ?>]</p>
 	</footer>
