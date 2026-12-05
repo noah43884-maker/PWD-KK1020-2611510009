@@ -15,3 +15,5 @@ pada pertemuan ke-2, saya:
 6. Menambahkan Header, section, formulir dan footer dengan mengatur padding, border dan margin.
 
 7. Menerapkan Flexbox pada navigasi pertemuan sebelumnya. menambahkan `nav ul` sebagai Flex Container untuk mengatur susunan elemen navigasi.
+
+8. Menjadikan `main` sebagai Grid Container, menentukan tata letak dua kolom, mengatur jarak antar-Grid item menggunakan gap, serta menempatkan bagian kontak pada seluruh lebar Grid menggunakan `Grid-column`.
