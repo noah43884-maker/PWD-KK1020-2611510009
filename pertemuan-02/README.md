@@ -13,3 +13,5 @@ pada pertemuan ke-2, saya:
 5. mengatur Box Model dengan menerapkan pada elemen halaman yang dikembangkan pada artefak pertemuan sebelumnya.yaitu pengaturan padding, border dan margin didalam berkas `style.css`.
 
 6. Menambahkan Header, section, formulir dan footer dengan mengatur padding, border dan margin.
+
+7. Menerapkan Flexbox pada navigasi pertemuan sebelumnya. menambahkan `nav ul` sebagai Flex Container untuk mengatur susunan elemen navigasi.
