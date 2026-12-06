@@ -17,3 +17,9 @@ pada pertemuan ke-2, saya:
 7. Menerapkan Flexbox pada navigasi pertemuan sebelumnya. menambahkan `nav ul` sebagai Flex Container untuk mengatur susunan elemen navigasi.
 
 8. Menjadikan `main` sebagai Grid Container, menentukan tata letak dua kolom, mengatur jarak antar-Grid item menggunakan gap, serta menempatkan bagian kontak pada seluruh lebar Grid menggunakan `Grid-column`.
+
+9. Menambahkan `media query`. main masih menggunakan dua kolom secara langsung, pada tahap ini aturan tersebut diubah sehingga satu kolom menjadi kondisi dasar sedangkan dua kolom ditempatkan sebagai perubahan pada media query. Didalam `@media` diterapkan ketika lebar viewport mencapai minimal 768px, pada kondisi tersebut main menggunakan dua kolom dengan ukuran yang sama.
+
+10. Penyesuaian Navigasi dan Contact pada Viewport lebih lebar. Saya sudah menguji viewport lebih sempit yang dimana Navigasi Beranda, Tentang, dan kontak  tersusun vertikal dan pada bagian Home, tentang saya dan contact tersusun satu kolom. dan saya sudah juga menguji viewport lebih lebar, navigasi beranda, tentang saya dan kontak tersusun dalam dua kolom. dan bagian kontak membentang dari kolom pertama hingga kolom terakhir.
+
+11. Pada saat saya memvalidasi `style.css` melalui `W3C` CSS Validation Service; tampilan yang muncul 2 error dibarisan 144 dan 201, perbaikan yang saya lakukan adalah pada baris 144 value error, karena pada tulisan background-color terdapat tanda titik dua (2x), dan dibaris 201 saya lebih meletakkan tanda kurung kurawal diakhirnya. Setelah saya melakukan perbaikan dan memvalidasi kembali tidak ditemukan galat lagi.
