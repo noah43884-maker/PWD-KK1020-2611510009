@@ -23,3 +23,5 @@ pada pertemuan ke-2, saya:
 10. Penyesuaian Navigasi dan Contact pada Viewport lebih lebar. Saya sudah menguji viewport lebih sempit yang dimana Navigasi Beranda, Tentang, dan kontak  tersusun vertikal dan pada bagian Home, tentang saya dan contact tersusun satu kolom. dan saya sudah juga menguji viewport lebih lebar, navigasi beranda, tentang saya dan kontak tersusun dalam dua kolom. dan bagian kontak membentang dari kolom pertama hingga kolom terakhir.
 
 11. Pada saat saya memvalidasi `style.css` melalui `W3C` CSS Validation Service; tampilan yang muncul 2 error dibarisan 144 dan 201, perbaikan yang saya lakukan adalah pada baris 144 value error, karena pada tulisan background-color terdapat tanda titik dua (2x), dan dibaris 201 saya lebih meletakkan tanda kurung kurawal diakhirnya. Setelah saya melakukan perbaikan dan memvalidasi kembali tidak ditemukan galat lagi.
+
+12. Menambahkan elemen <`script`> pada HTML
