@@ -27,3 +27,5 @@ pada pertemuan ke-2, saya:
 12. Menambahkan elemen <`script`> pada HTML, dan membuat berkas `script.js` diluar `index.html`. lalu menghubungkan `script.js` dengan `index.html`. terus saya menjalankan dan menguji halaman, langkah serta hasil pengujian aktual (termasuk penghapusan kode uji sementara dan pengecekan ulang Console).
 
 13. Menambahkan id di berkas `index.html`, lalu mengujinya di Console, awalnya null karena id="navToggle" dan id="navMenu" belum diisi di berkas `index.html`. Setelah diisi dan disimpan akhirnya berhasil.
+
+14. pada saat salah satu radio button jenis pesan dipilih, melalui Console terdapat null. saya melakukan perubahan dan pangujian jenis_pesan.
