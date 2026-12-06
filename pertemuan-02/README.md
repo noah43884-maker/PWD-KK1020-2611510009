@@ -24,4 +24,4 @@ pada pertemuan ke-2, saya:
 
 11. Pada saat saya memvalidasi `style.css` melalui `W3C` CSS Validation Service; tampilan yang muncul 2 error dibarisan 144 dan 201, perbaikan yang saya lakukan adalah pada baris 144 value error, karena pada tulisan background-color terdapat tanda titik dua (2x), dan dibaris 201 saya lebih meletakkan tanda kurung kurawal diakhirnya. Setelah saya melakukan perbaikan dan memvalidasi kembali tidak ditemukan galat lagi.
 
-12. Menambahkan elemen <`script`> pada HTML
+12. Menambahkan elemen <`script`> pada HTML, dan membuat berkas `script.js` diluar `index.html`. lalu menghubungkan `script.js` dengan `index.html`. terus saya menjalankan dan menguji halaman, langkah serta hasil pengujian aktual (termasuk penghapusan kode uji sementara dan pengecekan ulang Console).
