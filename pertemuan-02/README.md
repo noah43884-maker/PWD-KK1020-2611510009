@@ -31,4 +31,14 @@ pada pertemuan ke-2, saya:
 
 15. di tahap ini sebenarnya hasilnya tidak null, hanya pada radio button pada elemen pertanyaan tidak saya klik sehingga tidak terbaca jeni_pesan. setelah saya klik lingkar kecil di pertanyaan sehingga lingkaran kecil menjadi biru lalu saya coba lagi uji melalui console dn hasilnya tidak null dan mengarah ke pertanyaan.
 
-sekarang memilih beberapa elemen dengan querySelectorAll(). saya menambahkan properti length di `script.js`. lalu saya melakukan pengujian terlihat saat belum ada checbox yang dicentang, perintah mengembalikan NodeList [], dan pada saat checkbox dicentang, perintah mengembalikan elemen yang dipilih. NodeList [input#minat-css].
+16. sekarang memilih beberapa elemen dengan querySelectorAll(). saya menambahkan properti length di `script.js`. lalu saya melakukan pengujian terlihat saat belum ada checbox yang dicentang, perintah mengembalikan NodeList [], dan pada saat checkbox dicentang, perintah mengembalikan elemen yang dipilih. NodeList [input#minat-css].
+
+17. saya akan menguji teks pada kolom nama, email, dan semester. terlebih dahulu saya menambahkan properti 
+const namaInput = document.getElementById("nama");
+const nama = namaInput.value;
+const emailInput = documentElementById("email");
+cosnt semesterInput = documentElementById("semester");
+const email = emailInput.value;
+const semester = semesterInput.value;
+setelah saya menambahkan properti tersebut saya melakukan pengujian. yang dimana pada saat melakukan pengujian di console terdapat error dikarenakan penulisan semester pada `index.html` tidak sama pada saat saya menulis di `script.js`. lalu saya lakukan perbaikan dan hasilnya berhasil. pada saat saya ketik nama, email, semester di radio button. dan saya lalu menguji di console berhasil.
+
