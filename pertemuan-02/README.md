@@ -31,3 +31,4 @@ pada pertemuan ke-2, saya:
 
 15. di tahap ini sebenarnya hasilnya tidak null, hanya pada radio button pada elemen pertanyaan tidak saya klik sehingga tidak terbaca jeni_pesan. setelah saya klik lingkar kecil di pertanyaan sehingga lingkaran kecil menjadi biru lalu saya coba lagi uji melalui console dn hasilnya tidak null dan mengarah ke pertanyaan.
 
+sekarang memilih beberapa elemen dengan querySelectorAll(). saya menambahkan properti length di `script.js`. lalu saya melakukan pengujian terlihat saat belum ada checbox yang dicentang, perintah mengembalikan NodeList [], dan pada saat checkbox dicentang, perintah mengembalikan elemen yang dipilih. NodeList [input#minat-css].
