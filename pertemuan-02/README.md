@@ -1,5 +1,4 @@
 # PWD-KK1020-2611510009
-
 pada pertemuan ke-2, saya:
 
 1. menyiapkan artefak pertemuan-01 sebagai baseline pertemuan-02, hasilnya pada pertemuan-02 halaman masih sama dengan pertemuan-01
@@ -29,3 +28,6 @@ pada pertemuan ke-2, saya:
 13. Menambahkan id di berkas `index.html`, lalu mengujinya di Console, awalnya null karena id="navToggle" dan id="navMenu" belum diisi di berkas `index.html`. Setelah diisi dan disimpan akhirnya berhasil.
 
 14. pada saat salah satu radio button jenis pesan dipilih, melalui Console terdapat null. saya melakukan perubahan dan pangujian jenis_pesan.
+
+15. di tahap ini sebenarnya hasilnya tidak null, hanya pada radio button pada elemen pertanyaan tidak saya klik sehingga tidak terbaca jeni_pesan. setelah saya klik lingkar kecil di pertanyaan sehingga lingkaran kecil menjadi biru lalu saya coba lagi uji melalui console dn hasilnya tidak null dan mengarah ke pertanyaan.
+
