@@ -16,6 +16,17 @@ const semesterInput = document.getElementById("semester");
 const nama = namaInput.value;
 const email = emailInput.value;
 const semester = semesterInput.value;
+const formFeedback = document.getElementById("formFeedback");
+if (topikDipilih.length === 0) {
+    // Proses validasi ketika belum ada topik yang dipilih.
+    formFeedback.textContent = "Silahkan pilih minimal satu topik terlebih dahulu.";
+} else if (!nama || !email || !semester) {
+    formFeedback.textContent = "Lengkap data nama, email, dan semester.";
+} else {
+    formFeedback.textContent = "Form berhasil divalidasi.";   
+}
+
+
 
 
 
