@@ -39,7 +39,12 @@
         color: #ffffff;
         font-weight: bold;
         text-decoration: none;
-     }
+
+    #navMenu.nav-open {
+        background-color: #004c7a;
+        padding: 10px;
+        border-radius: 4px;
+    }
 
      main {
         display: grid;
@@ -197,5 +202,5 @@
     #contact {
         grid-column: 1 / -1;
     }
-
+    
 }

@@ -25,6 +25,10 @@ if (topikDipilih.length === 0) {
 } else {
     formFeedback.textContent = "Form berhasil divalidasi.";   
 }
+const isOpen = navMenu.classList.toggle("nav-open");
+
+
+
 
 
 
